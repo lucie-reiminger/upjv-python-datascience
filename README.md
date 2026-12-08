@@ -22,6 +22,7 @@ Python & Data Science réalisés sur Google Colab.
 | [TD7](td07_enonce.ipynb) | Étude de cas statistiques + Mini-projet 1 | :white_check_mark: |
 | [TD8](td08_enonce.ipynb) | Panda : Agrégation et Transformation | :white_check_mark: |
 | [TD10](td10_enonce.ipynb) | Découpage, indexation et visualisation des DataFrames | :white_check_mark: |
+| [TD11](td11_enonce.ipynb) | Mini-projet 2 — Analyse des scores SAT NYC | :white_check_mark: |
 
 ## Crédits
 
